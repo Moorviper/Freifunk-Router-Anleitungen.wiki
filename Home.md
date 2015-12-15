@@ -4,25 +4,33 @@ Welcome to the Freifunk-Router-Anleitungen wiki!
 
 | Router Name  	| front/back  	|   	|   	|   	|
 |---	|---	|---	|---	|---	|
+|   |   |   |   |   |
 buffalo-wzr-hp-ag300h-wzr-600dhp |<img src="http://www.dd-wrt.com/wiki/images/7/72/Wzr-hp-ag300h1.jpg" height="200">   |   |   |   |
 |   |<img src="http://www.dd-wrt.com/wiki/images/e/e0/Wzr-hp-ag300h2.jpg" height="200">   |   |   |   |
+|   |   |   |   |   |
 |   |   |   |   |   |
 buffalo-wzr-hp-g450h |<img src="http://www.buffalotech.com/content/images/products/wzr-hp-g450h_s1_lg.jpg" height="200">   |   |   |   |
 |   |<img src="http://www.chip.pl/images/testy/akcesoria/routery-wifi-n/buffalo-wzr-hp-g450h/55475_1.jpg/image_preview" height="200">   |   |   |   |
 |   |   |   |   |   |
+|   |   |   |   |   |
 d-link-dir-615-rev-c1 |<img src="http://www.dlink.com/-/media/Images/Products/DIR/615/DIR615H2ImageLFrontGB.png" height="200">   |   |   |   |
 |   |<img src="http://www.dlink.com/-/media/Images/Products/DIR/615/DIR615H2ImageLBack.png" height="200">   |   |   |   |
+|   |   |   |   |   |
 |   |   |   |   |   |
 d-link-dir-825-rev-b1 |<img src="http://www.dd-wrt.com/wiki/images/8/8d/D-Link_DIR-825.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-gl-inet-6408a-v1 |   |   |   |   |
+|   |   |   |   |   |
+gl-inet-6408a-v1 |<img src="http://ecx.images-amazon.com/images/I/51nqdK4J6zL._SL1000_.jpg" height="200">   |   |   |   |
+|   |<img src="http://ecx.images-amazon.com/images/I/514hq-6seOL._SL1000_.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-gl-inet-6416a-v1 |   |   |   |   |
+gl-inet-6416a-v1 |<img src="http://ecx.images-amazon.com/images/I/51nqdK4J6zL._SL1000_.jpg" height="200">   |   |   |   |
+|   |<img src="http://ecx.images-amazon.com/images/I/514hq-6seOL._SL1000_.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-linksys-wrt160nl |   |   |   |   |
+linksys-wrt160nl |<img src="http://www.linksys.com/images/productmt/834027/372.jpg" height="200">   |   |   |   |
+|   |<img src="http://ecx.images-amazon.com/images/I/71xfEo8DouL._SL1500_.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 netgear-wndr3700 |   |   |   |   |
