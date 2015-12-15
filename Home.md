@@ -51,8 +51,8 @@ netgear-wndr4300 |<img src="http://content.hwigroup.net/images/news/Netgear_WNDR
 netgear-wndrmacv2 |<img src="http://www.wifi-lifestyle.com/wp-content/uploads/2013/12/netgear-wndrmac.jpg" height="200">  |   |   |   |
 |   |<img src="http://www.techbuy.com.au/images/extra/e2011072061274.jpg" height="200">  |   |   |   |
 |   |   |   |   |   |
-tp-link-cpe210-v1.0 |   |   |https://wiki.openwrt.org/toh/tp-link/tl-cpe210   |   |
-|   |   |   |   |   |
+tp-link-cpe210-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |   |https://wiki.openwrt.org/toh/tp-link/tl-cpe210   |   |
+|   | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
 |   |   |   |   |   |
 tp-link-cpe220-v1.0 |   |   |   |   |
 |   |   |   |   |   |
