@@ -52,7 +52,7 @@ netgear-wndrmacv2 |<img src="http://www.wifi-lifestyle.com/wp-content/uploads/20
 |   |<img src="http://www.techbuy.com.au/images/extra/e2011072061274.jpg" height="200">  |   |   |   |
 |   |   |   |   |   |
 tp-link-cpe210-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |   |https://wiki.openwrt.org/toh/tp-link/tl-cpe210   |   |
-|   | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
+| SPECS DONE  | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
 |   |   |   |   |   |
 tp-link-cpe220-v1.0 |   |   |   |   |
 |   |   |   |   |   |
@@ -166,19 +166,19 @@ tp-link-tl-wr743n-nd-v2 |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr841n-nd-v3 |   |   |   |   |
-|   |   |   |   |   |
+| SPECS DONE  |   |   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr841n-nd-v5 |   |   |   |   |
-|   |   |   |   |   |
+| SPECS DONE  |   |   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr841n-nd-v7 |   |   |   |   |
-|   |   |   |   |   |
+| SPECS DONE  |   |   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr841n-nd-v8 |   |   |   |   |
-|   |   |   |   |   |
+| SPECS DONE  |   |   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr841n-nd-v9 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v8/front.jpg" height="200">   |   |   |
-|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v10/back.jpg" height="200">   |   |   |
+| SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v10/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr842n-nd-v1 |   |   |   |   |
 |   |   |   |   |   |
