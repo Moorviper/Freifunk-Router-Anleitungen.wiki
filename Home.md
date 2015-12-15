@@ -33,8 +33,8 @@ linksys-wrt160nl |<img src="http://www.linksys.com/images/productmt/834027/372.j
 |   |<img src="http://ecx.images-amazon.com/images/I/71xfEo8DouL._SL1500_.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-netgear-wndr3700 |   |   |   |   |
-|   |   |   |   |   |
+netgear-wndr3700 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 netgear-wndr3700v2 |   |   |   |   |
 |   |   |   |   |   |
