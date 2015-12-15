@@ -2,7 +2,7 @@ Welcome to the Freifunk-Router-Anleitungen wiki!
 
 ***
 
-| Router Name  	| front/back  	|   	|   	|   	|
+| Router Name  	| front/back(Bild)  	|front/back(vector)   	|   	|   	|
 |---	|---	|---	|---	|---	|
 |   |   |   |   |   |
 buffalo-wzr-hp-ag300h-wzr-600dhp |<img src="http://www.dd-wrt.com/wiki/images/7/72/Wzr-hp-ag300h1.jpg" height="200">   |   |   |   |
@@ -177,8 +177,8 @@ tp-link-tl-wr841n-nd-v7 |   |   |   |   |
 tp-link-tl-wr841n-nd-v8 |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr841n-nd-v9 |   |   |   |   |
-|   |   |   |   |   |
+tp-link-tl-wr841n-nd-v9 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v8/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v10/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr842n-nd-v1 |   |   |   |   |
 |   |   |   |   |   |
