@@ -180,72 +180,72 @@ tp-link-tl-wr841n-nd-v8 |   |<img src="https://raw.githubusercontent.com/Moorvip
 tp-link-tl-wr841n-nd-v9 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v8/front.jpg" height="200">   |   |   |
 | SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v10/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr842n-nd-v1 |   |   |   |   |
+tp-link-tl-wr842n-nd-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr842n-nd-v1/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr842n-nd-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+tp-link-tl-wr842n-nd-v2 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr842n-nd-v2/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr842n-nd-v2/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr842n-nd-v2 |   |   |   |   |
+tp-link-tl-wr941n-nd-v2 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v2/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v2/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+tp-link-tl-wr941n-nd-v3 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v3/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v3/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr941n-nd-v2 |   |   |   |   |
+tp-link-tl-wr941n-nd-v4 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v4/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v4/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+tp-link-tl-wr941n-nd-v5 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v5/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr941n-nd-v5/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr941n-nd-v3 |   |   |   |   |
+tp-link-tl-wr1043n-nd-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr1043n-nd-v1/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr1043n-nd-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+tp-link-tl-wr1043n-nd-v2 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr1043n-nd-v2/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr1043n-nd-v2/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr941n-nd-v4 |   |   |   |   |
+tp-link-tl-wr2543n-nd-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr2543n-nd-v1/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr2543n-nd-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+ubiquiti-bullet-m |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-bullet-m/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-bullet-m/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr941n-nd-v5 |   |   |   |   |
+ubiquiti-loco-m-xw |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-loco-m-xw/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-loco-m-xw/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+ubiquiti-loco-m |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-loco-m/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-loco-m/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr1043n-nd-v1 |   |   |   |   |
+ubiquiti-nanostation-m-xw |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-nanostation-m-xw/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-nanostation-m-xw/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+ubiquiti-nanostation-m |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-nanostation-m/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-nanostation-m/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr1043n-nd-v2 |   |   |   |   |
+ubiquiti-picostation-m |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-picostation-m/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-picostation-m/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+ubiquiti-rocket-m |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-rocket-m/front.jpg" height="200">   |   |   |
+|  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-rocket-m/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr2543n-nd-v1 |   |   |   |   |
+ubiquiti-unifi-ap-pro |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-unifi-ap-pro/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-unifi-ap-pro/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+ubiquiti-unifi |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-unifi/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-unifi/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-ubiquiti-bullet-m |   |   |   |   |
+ubiquiti-unifiap-outdoor |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-unifiap-outdoor/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-unifiap-outdoor/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+x86-generic.img |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-generic.img/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-generic.img/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-ubiquiti-loco-m-xw |   |   |   |   |
+x86-kvm.img |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-kvm.img/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-kvm.img/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+x86-virtualbox.vdi |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-virtualbox.vdi/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-virtualbox.vdi/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-ubiquiti-loco-m |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-nanostation-m-xw |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-nanostation-m |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-picostation-m |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-rocket-m |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-unifi-ap-pro |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-unifi |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-ubiquiti-unifiap-outdoor |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-x86-generic.img |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-x86-kvm.img |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-x86-virtualbox.vdi |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-x86-vmware.vmdk |   |   |   |   |
-|   |   |   |   |   |
+x86-vmware.vmdk |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-vmware.vmdk/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-vmware.vmdk/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
