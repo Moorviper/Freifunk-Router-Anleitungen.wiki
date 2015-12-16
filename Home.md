@@ -117,14 +117,14 @@ tp-link-tl-wa901n-nd-v2 |   |   |   |   |
 tp-link-tl-wa901n-nd-v3 |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wdr3500-v1 |   |   |   |   |
+tp-link-tl-wdr3500-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr3500-v1/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr3500-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+tp-link-tl-wdr3600-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr3600-v1/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr3600-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wdr3600-v1 |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-tp-link-tl-wdr4300-v1 |   |   |   |   |
-|   |   |   |   |   |
+tp-link-tl-wdr4300-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr4300-v1/front.jpg" height="200">   |   |   |
+|   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr4300-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wdr4900-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr4900-v1/front.jpg" height="200">   |   |   |
 |   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wdr4900-v1/back.jpg" height="200">   |   |   |
