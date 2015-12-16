@@ -140,7 +140,8 @@ tp-link-tl-wr740n-nd-v1 |   |<img src="https://raw.githubusercontent.com/Moorvip
 |   |   |   |   |   |
 tp-link-tl-wr740n-nd-v3 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr740n-nd-v3/front.jpg" height="200">   |   |   |
 | SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr740n-nd-v3/back.jpg" height="200">   |   |   |
-|   |   |   |   |   |tp-link-tl-wr740n-nd-v4 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr740n-nd-v4/front.jpg" height="200">   |   |   |
+|   |   |   |   |   |
+tp-link-tl-wr740n-nd-v4 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr740n-nd-v4/front.jpg" height="200">   |   |   |
 | SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr740n-nd-v4/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr740n-nd-v5 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr740n-nd-v5/front.jpg" height="200">   |   |   |
