@@ -162,20 +162,20 @@ tp-link-tl-wr741n-nd-v5 |   |   |   |   |
 tp-link-tl-wr743n-nd-v1 |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr743n-nd-v2 |   |   |   |   |
+tp-link-tl-wr743n-nd-v2 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr743n-nd-v2/front.jpg" height="200">   |   |   |
+| SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr743n-nd-v2/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
+tp-link-tl-wr841n-nd-v3 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v3/front.jpg" height="200">   |   |   |
+| SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v3/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr841n-nd-v3 |   |   |   |   |
-| SPECS DONE  |   |   |   |   |
+tp-link-tl-wr841n-nd-v5 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v5/front.jpg" height="200">   |   |   |
+| SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v5/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr841n-nd-v5 |   |   |   |   |
-| SPECS DONE  |   |   |   |   |
+tp-link-tl-wr841n-nd-v7 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v7/front.jpg" height="200">   |   |   |
+| SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v7/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wr841n-nd-v7 |   |   |   |   |
-| SPECS DONE  |   |   |   |   |
-|   |   |   |   |   |
-tp-link-tl-wr841n-nd-v8 |   |   |   |   |
-| SPECS DONE  |   |   |   |   |
+tp-link-tl-wr841n-nd-v8 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v9/front.jpg" height="200">   |   |   |
+| SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v9/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wr841n-nd-v9 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v8/front.jpg" height="200">   |   |   |
 | SPECS DONE  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v10/back.jpg" height="200">   |   |   |
