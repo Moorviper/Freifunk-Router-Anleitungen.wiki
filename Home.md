@@ -54,14 +54,14 @@ netgear-wndrmacv2 |<img src="http://www.wifi-lifestyle.com/wp-content/uploads/20
 tp-link-cpe210-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |  <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/front.jpg" height="200">|<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/back.jpg" height="200">     |https://wiki.openwrt.org/toh/tp-link/tl-cpe210   | 
 | SPECS DONE  | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
 |   |   |   |   |   |
-tp-link-cpe220-v1.0 |   |   |   |   |
+tp-link-cpe220-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |  <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/front.jpg" height="200">|<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/back.jpg" height="200">     |https://wiki.openwrt.org/toh/tp-link/tl-cpe210   | 
+| SPECS DONE  | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
 |   |   |   |   |   |
+tp-link-cpe510-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |  <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/front.jpg" height="200">|<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/back.jpg" height="200">     |https://wiki.openwrt.org/toh/tp-link/tl-cpe510   | 
+| SPECS DONE  | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
 |   |   |   |   |   |
-tp-link-cpe510-v1.0 |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-tp-link-cpe520-v1.0 |   |   |   |   |
-|   |   |   |   |   |
+tp-link-cpe520-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |  <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/front.jpg" height="200">|<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/back.jpg" height="200">     |https://wiki.openwrt.org/toh/tp-link/tl-cpe510   | 
+| SPECS DONE  | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
 |   |   |   |   |   |
 tp-link-tl-mr3020-v1 |   |   |   |   |
 |   |   |   |   |   |
