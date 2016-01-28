@@ -108,8 +108,8 @@ tp-link-tl-wa830re-v2 |   |   |   |   |
 tp-link-tl-wa850re-v1 |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-tp-link-tl-wa860re-v1 |   |   |   |   |
-|   |   |   |   |   |
+tp-link-tl-wa860re-v1 |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wa860re-v1/front.jpg" height="200">   |   |   |
+| **  |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wa860re-v1/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-tl-wa901n-nd-v2 |   |   |   |   |
 |   |   |   |   |   |
