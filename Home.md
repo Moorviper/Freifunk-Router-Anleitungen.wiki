@@ -34,23 +34,23 @@ linksys-wrt160nl |<img src="http://www.linksys.com/images/productmt/834027/372.j
 |   |<img src="http://ecx.images-amazon.com/images/I/71xfEo8DouL._SL1500_.jpg" height="200">   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-netgear-wndr3700 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |   |   |   |
-|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |   |   |   |
+netgear-wndr3700 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">  |   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 netgear-wndr3700v2 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |   |   |   |
-|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 netgear-wndr3700v4 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |   |   |   |
-|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">  |   |   |
 |   |   |   |   |   |
 netgear-wndr3800 |<img src="http://i1.expansys.com/img/b/237984/netgear-wndr3800-n600-wireless-dual-band-gigabit-router.jpg" height="200">  |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-netgear-wndr4300 |<img src="http://content.hwigroup.net/images/news/Netgear_WNDR4300_01.jpg" height="200">  |   |   |   |
+netgear-wndr4300 |<img src="http://content.hwigroup.net/images/news/Netgear_WNDR4300_01.jpg" height="200">  |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 netgear-wndrmacv2 |<img src="http://www.wifi-lifestyle.com/wp-content/uploads/2013/12/netgear-wndrmac.jpg" height="200">  |   |   |   |
-|   |<img src="http://www.techbuy.com.au/images/extra/e2011072061274.jpg" height="200">  |   |   |   |
+|   |<img src="http://www.techbuy.com.au/images/extra/e2011072061274.jpg" height="200">  |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndrmacv2/front.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 tp-link-cpe210-v1.0 |<img src="http://www.tp-link.com/resources/images/products/large/CPE510-1.jpg" height="200"><img src="http://www.tp-link.com/resources/images/products/large/CPE510-3.jpg" height="200">   |  <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/front.jpg" height="200">|<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-cpe210-v1.0/back.jpg" height="200">     |https://wiki.openwrt.org/toh/tp-link/tl-cpe210   | 
 | SPECS DONE  | <img src="https://wiki.openwrt.org/_media/media/tplink/tl-cpe210/cpe510_remove_case.jpg?cache=" height="200">  |   |   |   |
