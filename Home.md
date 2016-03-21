@@ -1,7 +1,8 @@
 Welcome to the Freifunk-Router-Anleitungen wiki!
 
 ***
-
+Gluon 2015.x
+***
 | Router Name  	| front/back(Bild)  	|front/back(vector)   	|  front/back(vector)  	|   	|
 |---	|---	|---	|---	|---	|
 |   |   |   |   |   |
@@ -254,4 +255,16 @@ x86-virtualbox.vdi |   |<img src="https://raw.githubusercontent.com/Moorviper/Fr
 |   |   |   |   |   |
 x86-vmware.vmdk |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-vmware.vmdk/front.jpg" height="200">   |   |   |
 |   |   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-vmware.vmdk/back.jpg" height="200">   |   |   |
+|   |   |   |   |   |
+
+
+***
+Gluon 2016.x
+***
+| Router Name  	| front/back(Bild)  	|front/back(vector)   	|  front/back(vector)  	|   	|
+|---	|---	|---	|---	|---	|
+|   |   |   |   |   |
+buffalo-wzr-hp-ag300h-wzr-600dhp |<img src="http://www.dd-wrt.com/wiki/images/7/72/Wzr-hp-ag300h1.jpg" height="200">   |   |   |   |
+|   |<img src="http://www.dd-wrt.com/wiki/images/e/e0/Wzr-hp-ag300h2.jpg" height="200">   |   |   |   |
+|   |   |   |   |   |
 |   |   |   |   |   |
