@@ -35,19 +35,19 @@ linksys-wrt160nl |<img src="http://www.linksys.com/images/productmt/834027/372.j
 |   |   |   |   |   |
 |   |   |   |   |   |
 netgear-wndr3700 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">  |   |   |   |
-|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-netgear-wndr3700v2 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |   |   |   |
-|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">   |   |   |
+netgear-wndr3700v2 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700v2/front.jpg" height="200">   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700v2/back.jpg" height="200">   |   |   |
 |   |   |   |   |   |
-netgear-wndr3700v4 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |   |   |   |
-|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">  |   |   |
+netgear-wndr3700v4 |<img src="http://www.routertest.net/wp-content/uploads/2014/03/netgear-wndr3700-100pes-543.jpg" height="200">   |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700v4/front.jpg" height="200">   |   |   |
+|   |<img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/back.jpg" height="200">  |   |   |
 |   |   |   |   |   |
-netgear-wndr3800 |<img src="http://i1.expansys.com/img/b/237984/netgear-wndr3800-n600-wireless-dual-band-gigabit-router.jpg" height="200">  |   |   |   |
+netgear-wndr3800 |<img src="http://i1.expansys.com/img/b/237984/netgear-wndr3800-n600-wireless-dual-band-gigabit-router.jpg" height="200">  |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3800/front.jpg" height="200">   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-netgear-wndr4300 |<img src="http://content.hwigroup.net/images/news/Netgear_WNDR4300_01.jpg" height="200">  |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr3700/front.jpg" height="200">   |   |   |
-|   |   |   |   |   |
+netgear-wndr4300 |<img src="http://content.hwigroup.net/images/news/Netgear_WNDR4300_01.jpg" height="200">  |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr4300/front.jpg" height="200">   |   |   |
+|   |   | <img src="http://www.ixbt.com/comm/netgear-wndr3700/wndr3700-2-b.jpg" height="200">   | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndr4300/back.jpg" height="200">  |   |   |
 |   |   |   |   |   |
 netgear-wndrmacv2 |<img src="http://www.wifi-lifestyle.com/wp-content/uploads/2013/12/netgear-wndrmac.jpg" height="200">  |   |   |   |
 |   |<img src="http://www.techbuy.com.au/images/extra/e2011072061274.jpg" height="200">  |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/netgear-wndrmacv2/front.jpg" height="200">   |   |   |
