@@ -5,7 +5,6 @@ Gluon 2015.x
 ***
 
 ### Buffalo
-### Buffalo
 ***
 | Router Name  	| front | back |
 |---	        |---	|---   |
