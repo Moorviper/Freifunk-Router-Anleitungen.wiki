@@ -5,6 +5,7 @@ Gluon 2015.x
 ***
 
 ### Buffalo
+### Buffalo
 ***
 | Router Name  	| front | back |
 |---	        |---	|---   |
@@ -315,4 +316,34 @@ ubiquiti-unifiap-outdoor |<img src=https://raw.githubusercontent.com/Moorviper/F
 wd-my-net-n600 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/wd-my-net-n600/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/wd-my-net-n600/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
 wd-my-net-n750 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/wd-my-net-n750/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/wd-my-net-n750/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+### Gluon 2016.1.3 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+alfa-ap121 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/alfa-ap121/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/alfa-ap121/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+alfa-ap121u |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/alfa-ap121u/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/alfa-ap121u/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+alfa-hornet-ub |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/alfa-hornet-ub/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/alfa-hornet-ub/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+tp-link-tl-wa7510n-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wa7510n-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wa7510n-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+### Gluon 2016.1.4 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+8devices-carambola2-board |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/8devices-carambola2-board/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/8devices-carambola2-board/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+meraki-mr12 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr12/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr12/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+meraki-mr16 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr16/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr16/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+meraki-mr62 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr62/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr62/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+meraki-mr66 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr66/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr66/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
