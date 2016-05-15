@@ -316,6 +316,16 @@ wd-my-net-n600 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Ro
 |   |   |   |   |   |
 wd-my-net-n750 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/wd-my-net-n750/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/wd-my-net-n750/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
+### Gluon 2016.1.1 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+onion-omega |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/onion-omega/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/onion-omega/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+tp-link-tl-mr13u-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-mr13u-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-mr13u-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
 ### Gluon 2016.1.3 added Device
 ***
 ### ar71xx-generic
