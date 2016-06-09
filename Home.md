@@ -220,7 +220,7 @@ x86-virtualbox.vdi |<img src=https://raw.githubusercontent.com/Moorviper/Freifun
 |   |   |   |   |   |
 x86-vmware.vmdk |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-vmware.vmdk/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/x86-vmware.vmdk/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
-### Gluon 2016.x dive
+### Gluon 2016.x diverse
 ***
 ### Xiaomi
 ***
