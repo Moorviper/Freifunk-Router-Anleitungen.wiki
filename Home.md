@@ -356,3 +356,90 @@ meraki-mr62 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Route
 |   |   |   |   |   |
 meraki-mr66 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr66/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/meraki-mr66/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
+### Gluon 2016.1.5 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+openmesh-mr600-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr600-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr600-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-mr600-v2 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr600-v2/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr600-v2/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-mr900-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr900-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr900-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-mr900-v2 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr900-v2/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-mr900-v2/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om2p-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om2p-v2 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-v2/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-v2/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om2p-hs-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-hs-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-hs-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om2p-hs-v2 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-hs-v2/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-hs-v2/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om2p-lc-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-lc-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om2p-lc-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om5p-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om5p-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om5p-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+openmesh-om5p-an-v1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om5p-an-v1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/openmesh-om5p-an-v1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+ubiquiti-rocket-m-xw |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-rocket-m-xw/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/ubiquiti-rocket-m-xw/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+tp-link-tl-wr841n-nd-v11 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v11/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wr841n-nd-v11/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+### Gluon 2016.2 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+
+ar71xx-generic
+^^^^^^^^^^^^^^
+
+* ALFA Network
+
+  - Tube2H
+  - N2
+  - N5
+
+* Buffalo
+
+  - WZR-HP-G300NH2
+
+* GL Innovations
+
+  - GL-AR150
+
+* OpenMesh
+
+  - MR1750 v1, v2 [#ath10k]_
+  - OM2P-HS v3
+  - OM5P-AC v1, v2 [#ath10k]_
+
+* TP-Link
+
+  - Archer C5 v1 [#ath10k]_
+  - Archer C7 v2 [#ath10k]_
+  - TL-WR710N v2.1
+  - TL-WR842N/ND v3
+
+* Ubiquiti
+
+  - UniFi AP AC Lite [#ath10k]_
+  - UniFi AP AC Pro [#ath10k]_
+
+.. [#ath10k]
+  Device uses the ath10k WLAN driver; no image is built unless GLUON_ATH10K_MESH
+  is set as described in :ref:`getting-started-make-variables`
+
+brcm2708-bcm2708
+^^^^^^^^^^^^^^^^
+
+* RaspberryPi 1
+
+brcm2708-bcm2709
+^^^^^^^^^^^^^^^^
+
+* RaspberryPi 2
