@@ -226,6 +226,8 @@ x86-vmware.vmdk |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-R
 ***
 | Router Name  	| front | back |
 |---	        |---	|---   |
+d-link-dir-860l-b1 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/d-link-dir-860l-b1/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/d-link-dir-860l-b1/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
 xiaomi-miwifi-mini |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/xiaomi-miwifi-mini/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/xiaomi-miwifi-mini/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
 ### Gluon 2016.1 added Device
