@@ -445,3 +445,12 @@ brcm2708-bcm2709
 ^^^^^^^^^^^^^^^^
 
 * RaspberryPi 2
+
+### Gluon 2016.2.1 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+tp-link-tl-wa901n-nd-v4 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wa901n-nd-v4/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/tp-link-tl-wa901n-nd-v4/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
