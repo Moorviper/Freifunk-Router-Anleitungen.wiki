@@ -416,7 +416,7 @@ buffalo-wzr-hp-g300nh2 |<img src=https://raw.githubusercontent.com/Moorviper/Fre
 ***
 | Router Name  	| front | back |
 |---	        |---	|---   |
-gl-ar150 imagename|<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/gl-ar150/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/gl-ar150/back.jpg height=200 width=222>   |
+gl-ar150 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/gl-ar150/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/gl-ar150/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
 ***
 ### OpenMesh
