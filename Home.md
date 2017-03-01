@@ -477,3 +477,18 @@ raspberry-pi-2 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Ro
 |---	        |---	|---   |
 tp-link-tl-wa901n-nd-v4 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wa901n-nd-v4/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wa901n-nd-v4/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
+### Gluon 2016.2.2 added Device
+***
+### ar71xx-generic
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+tp-link-tl-cpe210-eu |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-cpe210/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-cpe210/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+tp-link-tl-cpe510-eu |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-cpe510/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-cpe510/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+tp-link-tl-wa801n-nd-v3 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wa801n-nd-v3/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wa801n-nd-v3/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+tp-link-tl-wr841-nd-v11 eu |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr841-nd-v11/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr841-nd-v11/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
+
