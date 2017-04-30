@@ -500,5 +500,5 @@ tp-link-tl-wr940n-v4 |<img src=https://raw.githubusercontent.com/Moorviper/Freif
 |   |   |   |   |   |
 tp-link-tl-wr1043nd-v4 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr1043nd-v4/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr1043nd-v4/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
-tp-link-tl-wr841-nd-v12 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr841n-nd-v12/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr841-nd-v12/back.jpg height=200 width=222>   |
+tp-link-tl-wr841-nd-v12 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr841n-nd-v12/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/tp-link-tl-wr841n-nd-v12/back.jpg height=200 width=222>   |
 |   |   |   |   |   |
