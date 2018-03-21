@@ -546,7 +546,7 @@ GL Innovations GL-AR300M | |  |
 ***
 | Router Name  	| front | back |
 |---	        |---	|---   |
-GL Innovations TL-WR1043N v5 | |  |
+TP-Link TL-WR1043N v5 | |  |
 |   |   |   |   |   |
 
 ***
