@@ -557,4 +557,12 @@ TP-Link TL-WR1043N v5 | |  |
 Ubiquiti EdgeRouter-X | |  |
 Ubiquiti EdgeRouter-X SFP | |  |
 |   |   |   |   |   |
+
+### Gluon experimental Device
+***
+| Router Name  	| front | back |
+|---	        |---	|---   |
+ubiquiti-unifi-ac-mesh |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/ubiquiti-unifi-ac-mesh/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/ubiquiti-unifi-ac-mesh/back.jpg height=200 width=222>   |
+avm-fritz-box-4020 |<img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4020/front.jpg height=200 width=222>    | <img src=https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4020/back.jpg height=200 width=222>   |
+|   |   |   |   |   |
 	
