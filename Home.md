@@ -566,5 +566,5 @@ ubiquiti-unifi-ac-mesh |<img src="https://raw.githubusercontent.com/Moorviper/Fr
 |   |   |   |   |   |
 avm-fritz-box-4020 |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4020/front.svg?sanitize=true" height=200 width=222>    | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4020/back.svg?sanitize=true" height=200 width=222>   |
 |   |   |   |   |   |
-avm-fritz-box-4040 |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4040/front.svg height=200 width=222>    | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4040/back.svg?sanitize=true" height=200 width=222>   |
+avm-fritz-box-4040 |<img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4040/front.svg?sanitize=true" height=200 width=222>    | <img src="https://raw.githubusercontent.com/Moorviper/Freifunk-Router-Anleitungen/master/router/avm-fritz-box-4040/back.svg?sanitize=true" height=200 width=222>   |
 |   |   |   |   |   |
